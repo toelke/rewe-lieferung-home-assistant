@@ -85,7 +85,7 @@ typer-slim==0.24.0
     # via jaraco-text
 tzdata==2026.6
     # via arrow
-urllib3==2.8.0
+urllib3==2.8.1
     # via requests
 zc-lockfile==4.1
     # via cherrypy
